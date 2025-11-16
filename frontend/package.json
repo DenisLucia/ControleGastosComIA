@@ -1,0 +1,27 @@
+{
+  "name": "controle-gastos-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "vue": "^3.3.0",
+    "vue-router": "^4.1.0"
+  },
+  "devDependencies": {
+    "@testing-library/vue": "^8.1.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vitest/coverage-istanbul": "^4.0.8",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^27.1.0",
+    "vite": "^5.0.0",
+    "vitest": "^4.0.8"
+  }
+}

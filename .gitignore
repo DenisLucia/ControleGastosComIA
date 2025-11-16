@@ -1,0 +1,103 @@
+# -----------------------------
+# Global gitignore for ControleGastos
+# Covers: .NET / Visual Studio / VS Code / Rider / Node (frontend) / common OS files
+# Best-practice ignores: build outputs, user secrets, IDE caches, node_modules, logs, db files
+# -----------------------------
+
+## OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+## Editor directories and files
+.vscode/
+.idea/
+.history/
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider
+*.sln.iml
+
+## ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+## dotnet build outputs
+# Ignore build and obj folders for all projects
+**/bin/
+**/obj/
+[Bb]in/
+[Oo]bj/
+
+## Publish outputs
+**/publish/
+
+## Test results
+TestResults/
+*.trx
+
+## Logs
+logs/
+*.log
+backend/src/ControleGastos.Api/Logs/
+
+## User secrets and environment files
+# Keep appsettings.json but ignore local/dev overrides that may contain secrets
+appsettings.Development.json
+secrets.json
+.env
+.env.*
+.env.local
+
+## NuGet
+*.nupkg
+packages/
+.nuget/
+
+## Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+## Coverage and reporting
+coverage/
+coverage.*.xml
+*.lcov
+
+## Node / frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+build/
+/.vite
+/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Docker
+docker-compose.override.yml
+Dockerfile*
+
+## IDE / tooling
+*.log
+*.bak
+*.backup
+
+## Misc
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# End of .gitignore
